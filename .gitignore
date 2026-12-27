@@ -1,0 +1,10 @@
+﻿.venv/
+.idea/
+__pycache__/
+*.pyc
+dataset/
+known_faces/
+unknown_faces/
+*.pkl
+*.csv
+Videos - Shortcut.lnk
